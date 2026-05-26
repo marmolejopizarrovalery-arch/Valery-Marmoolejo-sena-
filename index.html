@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evidencia AA2-Ev3: Mi Sitio Web Personal</title>
+    <style>
+        /* ==========================================================================
+           ESTILOS GENERALES (Inspirados en la paleta de tonos café y crema)
+           ========================================================================== */
+        body {
+            font-family: 'Georgia', serif; /* Tipografía elegante estilo editorial */
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+            background-color: #fffaf5; /* Fondo general color crema muy suave */
+            color: #4a3b32; /* Texto marrón oscuro para máxima legibilidad */
+        }
+
+        /* ==========================================================================
+           MENÚ DE NAVEGACIÓN (Superior y minimalista)
+           ========================================================================== */
+        nav {
+            background-color: #fffaf5;
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #e6dcd3;
+        }
+
+        nav a {
+            color: #6e5445;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 2px; /* Espaciado de letras sofisticado */
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #c58f6d; /* Tono ocre suave al pasar el cursor */
+        }
+
+        /* ==========================================================================
+           BANNER PRINCIPAL / HERO (Fondo Ocre/Marrón)
+           ========================================================================== */
+        header {
+            background-color: #c58f6d; /* Color café ocre principal */
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            box-shadow: inset 0 0 100px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin: 0 0 10px 0;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+            opacity: 0.9;
+            margin: 0;
+        }
+
+        /* ==========================================================================
+           CONTENEDOR Y COLUMNAS INFERIORES
+           ========================================================================== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex; /* Alinea las secciones en columnas de lado a lado */
+            flex-wrap: wrap; /* Permite adaptabilidad en pantallas móviles */
+        }
+
+        /* Cada sección se comporta como una de las columnas limpias de la foto */
+        section {
+            flex: 1;
+            min-width: 280px; /* Evita que las columnas se aplasten en pantallas pequeñas */
+            padding: 50px 30px;
+            text-align: center;
+            border-right: 1px solid #ede3da;
+            box-sizing: border-box;
+        }
+
+        /* La última columna no lleva borde divisorio a la derecha */
+        section:last-child {
+            border-right: none;
+        }
+
+        /* Fondos alternados en tonos crema y beige para diferenciar las columnas */
+        section#perfil { background-color: #fcf4ec; }
+        section#comic  { background-color: #f7ede2; }
+        section#mapa   { background-color: #f3e6d8; }
+
+        /* Títulos de las secciones */
+        h2 {
+            color: #4a3b32;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            padding: 0;
+        }
+
+        /* Cajas contenedoras para el Cómic y el Mapa Mental */
+        .media-box {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #e1d4c7;
+            border-radius: 4px;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(74, 59, 50, 0.05);
+        }
+
+        .media-box img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 2px;
+            filter: sepia(0.15); /* Añade un sutil tono cálido a tus imágenes para que combinen */
+        }
+
+        /* ==========================================================================
+           PIE DE PÁGINA (Marrón muy oscuro / Casi negro)
+           ========================================================================== */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #1a1412; /* Fondo oscuro elegante */
+            color: #a3958d;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#perfil">Mi Perfil</a>
+        <a href="#comic">Historieta</a>
+        <a href="#mapa">Mapa Mental</a>
+    </nav>
+
+    <header>
+        <h1>Aprendiz Digital</h1>
+        <p>Programa de Formación Complementaria Virtual (SENA)</p>
+    </header>
+
+    <div class="container">
+
+        <section id="perfil">
+            <h2>👤 1. Perfil Personal</h2>
+            <p><strong>¡Hola! Mi nombre es Valery.</strong> Actualmente Tengo 17 años y estoy cursando el curso de Aprendiz digital , curso pedido por mi tecnologo Analisis Y desarrollo de sofware.</p>
+            <p>El propósito de este espacio es consolidar el uso de las Herramientas TIC, demostrando cómo optimizan las actividades de nuestra vida cotidiana, laboral y educativa.</p>
+            
+        <section id="comic">
+            <h2>🎨 2. Tira Cómica</h2>
+            <p>Comparto una breve historieta desarrollada en la plataforma Pixton, donde se ilustra de forma didáctica la implementación de las tecnologías en el entorno actual:</p>
+            
+            <div class="media-box">
+                <img src="tira comica.jpeg" alt="Cómic sobre herramientas TIC - Pixton">
+            </div>
+        </section>
+
+        <section id="mapa">
+            <h2>🗺️ 3. Mapa Mental</h2>
+            <p>Aquí se encuentra la estructura y clasificación de las herramientas tecnológicas que facilitan el aprendizaje autónomo y el trabajo colaborativo en internet:</p>
+            
+            <div class="media-box">
+                <img src="Mapa Mental, Valery Marmolejo.png" alt="Mapa Mental - ¿Cómo organizo las herramientas TIC?">
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Diseñado por Valery Marmolejo Pizarro | Evidencia AA2-Ev3 SENA</p>
+    </footer>
+
+</body>
+</html>
